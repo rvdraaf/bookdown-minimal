@@ -2,6 +2,4 @@
 
 ## RELEASE THE PEAR
 
-Release
-
-The Pear
+![Release the pear](pearto.jpg)
