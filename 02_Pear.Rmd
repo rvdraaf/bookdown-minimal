@@ -2,8 +2,12 @@
 
 ## RELEASE THE PEAR
 
-![Release the pear](pearto.jpg)
-
-<audio id="pearMusic" autoplay loop>
+<audio id="pearMusic" loop preload="auto">
   <source src="Pearto.mp3" type="audio/mpeg">
 </audio>
+
+<button id="pearButton" onclick="document.getElementById('pearMusic').play()">
+  RELEASE THE PEAR 🍐
+</button>
+
+![Release the pear](pearto.jpg)
